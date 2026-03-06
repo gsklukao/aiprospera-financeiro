@@ -1,16 +1,19 @@
 :root {
   /* Cores Premium para Planejamento Financeiro (AiProspera Design System) */
-  --primary: #0a2540; /* Dark Blue - Confiança e Estabilidade */
-  --secondary: #c39a32; /* Gold - Riqueza e Sucesso */
-  --accent: #00d4ff; /* Tech Blue - Inovação AiProspera */
+  --primary: #0a1f35; /* Darker Blue - Confiança Absoluta */
+  --secondary: #d4af37; /* Metallic Gold - Riqueza e Sucesso */
+  --accent: #00e5ff; /* Bright Tech Blue - Inovação AiProspera */
   --text-main: #1a1f36;
-  --text-light: #697386;
-  --bg-site: #f7f9fc;
+  --text-light: #6b7280;
+  --bg-site: #f8fafc;
   --bg-card: #ffffff;
   
-  --transition: all 0.3s ease;
-  --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-  --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+  --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+  --glow-primary: 0 0 20px rgba(10, 31, 53, 0.3);
+  --glow-accent: 0 0 25px rgba(0, 229, 255, 0.4);
+  --glow-gold: 0 0 20px rgba(212, 175, 55, 0.4);
 }
 
 * {
@@ -50,12 +53,22 @@ ul {
   padding: 0 2rem;
 }
 
-/* Glassmorphism Utility */
+/* Glassmorphism Utility Premium */
 .glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+}
+
+.glass-dark {
+  background: rgba(10, 31, 53, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  color: white;
 }
 
 /* Botões Modernos */
@@ -71,23 +84,28 @@ ul {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary), #1a3a5a);
+  background: linear-gradient(135deg, var(--primary) 0%, #1e3a5f 100%);
   color: white;
+  box-shadow: var(--glow-primary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(10, 37, 64, 0.3);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(10, 31, 53, 0.4);
+  background: linear-gradient(135deg, #1e3a5f 0%, var(--primary) 100%);
 }
 
 .btn-secondary {
-  background: linear-gradient(135deg, var(--secondary), #d4af37);
-  color: white;
+  background: linear-gradient(135deg, var(--secondary) 0%, #f9d976 100%);
+  color: var(--primary);
+  box-shadow: var(--glow-gold);
 }
 
 .btn-secondary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(195, 154, 50, 0.3);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(212, 175, 55, 0.5);
+  color: #000;
 }
 
 /* Animações Suaves */

@@ -34,15 +34,20 @@ function App() {
             <div className="container hero-content fade-in">
               <div className="hero-text">
                 <h1>Transforme sua <span className="highlight">Segurança Financeira</span> em Realidade</h1>
-                <p>Consultoria especializada para quem busca proteção patrimonial, investimentos inteligentes e um futuro tranquilo para a família.</p>
+                <p>Consultoria especializada para quem busca proteção patrimonial, investimentos inteligentes e um futuro tranquilo para a família e negócios.</p>
                 <div className="hero-btns">
-                  <a href="#contato" className="btn btn-secondary">Quero um Diagnóstico Gratuito</a>
-                  <a href="#servicos" className="btn btn-outline">Conhecer Nossas Soluções</a>
+                  <a href="#contato" className="btn btn-secondary">Quero um Diagnóstico Premium</a>
+                  <a href="#servicos" className="btn btn-primary">Conhecer Soluções</a>
                 </div>
               </div>
               <div className="hero-visual">
-                {/* Espaço para imagem gerada ou grafismo premium */}
-                <div className="abstract-shape"></div>
+                <div className="hero-image-wrapper">
+                  <img src="/hero-image.webp" alt="Gestão de Patrimônio e Planejamento Financeiro" className="hero-image" />
+                </div>
+                <div className="floating-badge">
+                  <span>+15</span>
+                  <small>Anos de Experiência</small>
+                </div>
               </div>
             </div>
           </section>
