@@ -42,7 +42,7 @@ function App() {
               </div>
               <div className="hero-visual">
                 <div className="hero-image-wrapper">
-                  <img src="/hero-image.webp" alt="Gestão de Patrimônio e Planejamento Financeiro" className="hero-image" />
+                  <img src={`${import.meta.env.BASE_URL}hero-image.webp`} alt="Gestão de Patrimônio e Planejamento Financeiro" className="hero-image" />
                 </div>
                 <div className="floating-badge">
                   <span>+15</span>
