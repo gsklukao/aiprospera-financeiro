@@ -1,37 +1,48 @@
-# AiProspera Financeiro 🚀
+# AiProspera Financeiro — landing page de consultoria financeira
 
-Uma solução robusta de planejamento e gestão financeira, desenvolvida com tecnologias de ponta para oferecer uma experiência premium e performance excepcional.
+Landing page de uma consultoria de planejamento financeiro (marca **Primus**), feita pela AiProspera. Foco em apresentação dos serviços, SEO local e conversão para contato com consultor.
 
-## 🛠️ Tech Stack
+**Demo:** https://gsklukao.github.io/aiprospera-financeiro/
 
-O projeto utiliza o que há de mais moderno no ecossistema web:
+![Prévia da página](docs/preview.png)
 
-- **Frontend**: [React 19](https://react.dev/) (Última versão, aproveitando as novas APIs)
-- **Linguagem**: [TypeScript](https://www.typescriptlang.org/) para maior segurança e escalabilidade.
-- **Build Tool**: [Vite 8](https://vitejs.dev/) garantindo um desenvolvimento ultra-rápido.
-- **Backend/Database**: [Supabase](https://supabase.com/) gerenciando autenticação e persistência de dados.
-- **Design**: Vanilla CSS focado em **Glassmorphism**, micro-animações e design responsivo (Mobile First).
-- **SEO**: Otimização dinâmica com `react-helmet-async` e metatags estruturadas para ranqueamento regional.
+## Stack
 
-## ✨ Capacidades & Diferenciais
+| Camada | Escolha |
+| --- | --- |
+| UI | React 19 + TypeScript |
+| Build | Vite 8 |
+| SEO | `react-helmet-async` (título e meta description por página) |
+| Estilo | CSS puro: variáveis, glassmorphism, animações de entrada, layout responsivo |
+| Qualidade | ESLint (typescript-eslint, react-hooks) |
+| Deploy | GitHub Actions → GitHub Pages |
 
-- **Dashboard Inteligente**: Visualização clara de dados financeiros com filtros dinâmicos.
-- **Performance de Elite**: Score de performance otimizado via build estática e processamento eficiente.
-- **Design Premium**: Interface moderna, limpa e funcional, focada na conversão de leads (Landing Page integrada).
-- **Escalabilidade**: Arquitetura modular preparada para expansão de novos módulos financeiros.
-- **Segurança**: Integração nativa com políticas RLS (Row Level Security) do Supabase.
+## Seções
 
-## 🚀 Como Executar
+- Cabeçalho fixo com navegação por âncoras e CTA "Falar com Consultor"
+- Hero com chamada principal, dois CTAs e selo de experiência
+- Grade de serviços (gestão de patrimônio, aposentadoria, proteção familiar, consultoria empresarial)
+- Bloco de atendimento por região (`#contato`), destino de todos os CTAs
+- Rodapé com links rápidos
 
-1. Clone o repositório
-2. Instale as dependências:
-   ```bash
-   npm install
-   ```
-3. Inicie o servidor de desenvolvimento:
-   ```bash
-   npm run dev
-   ```
+## Rodando localmente
+
+Requer Node 20+.
+
+```bash
+npm ci
+npm run dev       # servidor de desenvolvimento
+npm run lint      # ESLint
+npm run build     # checagem de tipos + build de produção em dist/
+npm run preview   # serve o build em http://localhost:4173/aiprospera-financeiro/
+```
+
+## Deploy
+
+Cada push na `main` roda lint e build em [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) e publica `dist/` no GitHub Pages. Pull requests rodam só a validação.
+
+O `base` em [`vite.config.ts`](vite.config.ts) é `/aiprospera-financeiro/`, o caminho do Pages. Para hospedar na raiz de um domínio, troque para `/`.
 
 ---
-Desenvolvido com ❤️ por [AiProspera](https://github.com/gsklukao)
+
+Feito por [AiProspera](https://github.com/gsklukao).

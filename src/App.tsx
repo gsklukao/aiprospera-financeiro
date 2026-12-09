@@ -21,7 +21,6 @@ function App() {
               <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#contato" className="btn btn-primary">Falar com Consultor</a></li>
               </ul>
             </nav>
@@ -77,7 +76,7 @@ function App() {
           </section>
 
           {/* CTA / SEO Local */}
-          <section className="cta-local">
+          <section id="contato" className="cta-local">
             <div className="container glass cta-inner">
               <h2>Atendimento Especializado na Sua Região</h2>
               <p>Especialistas prontos para te atender presencialmente ou via consultoria digital.</p>
@@ -105,11 +104,10 @@ function App() {
               <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#sobre">Sobre</a></li>
               </ul>
             </div>
             <div className="footer-copy">
-              <p>&copy; 2024 Primus Planejamento Financeiro. Todos os direitos reservados.</p>
+              <p>&copy; {new Date().getFullYear()} Primus Planejamento Financeiro. Todos os direitos reservados.</p>
               <p className="signature">Desenvolvido por <span className="ai-prospera">AiProspera - Soluções</span></p>
             </div>
           </div>
